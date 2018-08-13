@@ -4,7 +4,7 @@ Welcome to the Flexbox wiki!
 
 ## Documentation
 
-Basic concepts 
+[Basic concepts](Basic Concepts)
 
 Installation
 
