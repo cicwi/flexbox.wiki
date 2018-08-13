@@ -6,11 +6,11 @@ Meta data record of the Flexbox contains three sections: _geometry_, _settings_ 
 
 The _geometry_ section is the most essential one and can be of different types, depending on the complexity of the scanning. 
 Currently implemented types are:
-* basic
+* simple
 * static_offsets
 * linear_offsets
 
-The _basic_ type contains the minimum number of records needed to reconstruct a typical CT dataset: units, pixel and sizes, distances (SOD, SDD), ranges (angular).
+The _simple_ type contains the minimum number of records needed to reconstruct a typical CT dataset: units, pixel and sizes, distances (SOD, SDD), ranges (angular).
 
 In the _static_offsets_ type we add records that correspond to the static offsets applied to the source, object and detector positions.
 
