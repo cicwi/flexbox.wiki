@@ -4,11 +4,13 @@ Welcome to the Flexbox wiki!
 
 ## Documentation
 
-[Basic concepts](## Basic Concepts)
+[[Basic Concepts|Basic Concepts]]
 
-Installation
+[[Installation|Installation]]
 
-Examples
+[[Examples|Examples]]
+
+
 
 
 
